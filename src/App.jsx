@@ -682,8 +682,8 @@ function App() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          kullaniciAdi: kullaniciAdi,
-          sifre: sifre,
+          KullaniciAdi: kullaniciAdi,
+          Sifre: sifre,
         }),
       });
 
