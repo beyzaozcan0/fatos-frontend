@@ -676,7 +676,7 @@ function App() {
     setLoginError("");
 
     try {
-      const response = await fetch("http://beyzaozcan-001-site1.site4future.com/api/Auth/login", {
+      const response = await fetch("https://beyzaozcan-001-site1.site4future.com/api/Auth/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
