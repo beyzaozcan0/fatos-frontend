@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+}
+
+.music-dot{
+animation:pulseMusic 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseMusic{
+0%{
+transform:scale(1);
+opacity:.7;
+box-shadow:0 0 0 rgba(168,198,159,0);
+}
+
+50%{
+transform:scale(1.45);
+opacity:1;
+box-shadow:0 0 14px rgba(168,198,159,.85);
+}
+
+100%{
+transform:scale(1);
+opacity:.7;
+box-shadow:0 0 0 rgba(168,198,159,0);
+}
+}
